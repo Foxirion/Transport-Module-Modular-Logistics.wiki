@@ -8,7 +8,7 @@ Hey there, adventurer! Welcome to the **Transport Modules: Modular Logistics** w
 (Our team is constantly updating this wiki to keep you equipped with the most accurate and up-to-date information about our Minecraft mod. We're always adding new content and refining existing pages, so be sure to check back often! And don't worry about getting lost – we've made navigation a breeze with clear and intuitive page organization. Happy exploring!)
 
 
-## Official versions:
+## Official versions
 - 1.19.2 Forge
 - 1.20.1 Forge
 - 1.21.1 NeoForge & Fabric
