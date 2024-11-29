@@ -10,3 +10,4 @@ As a key ingredient, the Void Bottle unlocks the potential to craft a variety of
 
 ### 2) Embrace the Void (Drinking it)
 If you're feeling bold and your survival instincts are waning, the Void Bottle offers a final, albeit permanent, solution. Drinking the void within the bottle will instantly end your journey in the game, even in Creative mode. This is a risky move, especially in Hardcore mode, where death is final. Think carefully before taking this step, as it will erase your progress and leave you with a blank slate.
+Btw, if you don't have "keepInventory true" all the items from your inventory after dieing after drinking the void bottle will be deleted.
