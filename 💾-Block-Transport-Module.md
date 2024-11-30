@@ -7,7 +7,7 @@ Obtain the Block Transport Module through the following crafting recipe:
 ![block transport module recipe](https://github.com/user-attachments/assets/14967559-cdf6-4b8d-8f40-fd40c7ed322a)
 
 ## Usage
-Stock and transport your blocks like in the following exemple:
+Stock and transport your blocks like in the following example:
 
 ![2024-11-2318-17-52-ezgif com-optimize](https://github.com/user-attachments/assets/df81af31-0940-4ab1-878d-6570a80f3f2c)
 
