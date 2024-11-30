@@ -11,4 +11,4 @@ Obtain the Fluid Transport Module through the following crafting recipe:
 ## Usage
 Stock and transport your fluids like in the following example:
 
-_(gif will be added)_
+![fluid_gif](https://github.com/user-attachments/assets/15a0cb20-980a-4f58-98bf-39dcb02aaae7)
