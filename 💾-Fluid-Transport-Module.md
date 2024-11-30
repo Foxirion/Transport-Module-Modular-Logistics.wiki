@@ -6,7 +6,7 @@ Whether you're channeling vast amounts of water for irrigation, transporting lav
 ## Obtaining
 Obtain the Fluid Transport Module through the following crafting recipe:
 
-_(crafting will be added)_
+![crafting](https://github.com/user-attachments/assets/4f8d02ed-c3d0-43ce-95df-7c66bd784c06)
 
 ## Usage
 Stock and transport your fluids like in the following example:
