@@ -4,7 +4,7 @@ The Entity Transport Module revolutionizes mob relocation. This versatile module
 ## Obtaining
 Obtain the Entity Transport Module through the following crafting recipe:
 
-**To be added**
+![entity transport module recipe](https://github.com/user-attachments/assets/8f1cc9aa-c598-4e4c-b6ac-0dceab9a31c4)
 
 ## Usage
 Store and transport your mobs like in the following example:
