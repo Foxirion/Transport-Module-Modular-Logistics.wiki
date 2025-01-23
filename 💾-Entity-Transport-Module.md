@@ -9,4 +9,4 @@ Obtain the Entity Transport Module through the following crafting recipe:
 ## Usage
 Store and transport your mobs like in the following example:
 
-**To be added **
+**To be added**
