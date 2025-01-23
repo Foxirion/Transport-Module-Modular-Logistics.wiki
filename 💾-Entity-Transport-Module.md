@@ -9,4 +9,4 @@ Obtain the Entity Transport Module through the following crafting recipe:
 ## Usage
 Store and transport your mobs like in the following example:
 
-**To be added**
+![entity transport module recipe](https://github.com/Foxirion/Transport-Module-Modular-Logistics/blob/1.21-neo/src/main/resources/wiki_resources/entity_transport_module_usage.gif?raw=true)
