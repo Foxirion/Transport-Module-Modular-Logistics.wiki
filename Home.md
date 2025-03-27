@@ -14,3 +14,4 @@ Hey there, adventurer! Welcome to the **Transport Modules: Modular Logistics** w
 - 1.21.1 NeoForge & Fabric
 - 1.21.3 NeoForge
 - 1.21.4 NeoForge
+- 1.21.5 NeoForge
